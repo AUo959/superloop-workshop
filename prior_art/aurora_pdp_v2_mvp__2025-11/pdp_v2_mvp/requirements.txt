@@ -1,0 +1,9 @@
+# Required
+numpy
+fastapi
+pydantic
+uvicorn
+pytest
+
+# Optional (feature-flagged / fallback-safe)
+scipy

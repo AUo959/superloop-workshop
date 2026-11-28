@@ -1,0 +1,42 @@
+{
+  "validation_metrics": [
+    {
+      "name": "response_latency_ms",
+      "comparator": "max",
+      "target": 10.0,
+      "units": "ms",
+      "source": "pneumatic_validation_metrics.csv"
+    },
+    {
+      "name": "processing_efficiency",
+      "comparator": "min",
+      "target": 0.85,
+      "units": "ratio",
+      "source": "pneumatic_validation_metrics.csv"
+    },
+    {
+      "name": "entrainment_strength",
+      "comparator": "min",
+      "target": 0.70,
+      "units": "correlation",
+      "source": "pneumatic_validation_metrics.csv"
+    },
+    {
+      "name": "cognitive_boost_percent",
+      "comparator": "min",
+      "target": 10.0,
+      "units": "percent",
+      "source": "pneumatic_validation_metrics.csv"
+    }
+  ],
+  "optimization_targets": {
+    "viscosity": 0.10,
+    "breathing_frequency": 0.25,
+    "rhythm_perception": 0.80
+  },
+  "constants": {
+    "productive_ambiguity_min": 0.70,
+    "productive_ambiguity_max": 0.95,
+    "quantum_entanglement_minimum": 0.85
+  }
+}
